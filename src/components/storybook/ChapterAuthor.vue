@@ -10,7 +10,7 @@ defineProps({
   <section class="chapter-section">
     <div class="folio-author-line">
       <strong>{{ chapter.creatorRole }}</strong>
-      <span>{{ chapter.creatorAge }}</span>
+      <span>Odoo &amp; Open Source</span>
     </div>
 
     <p

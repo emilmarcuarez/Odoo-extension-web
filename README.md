@@ -72,4 +72,4 @@ npm run preview
 
 ## Autora
 
-**Emilmar Cuarez** (24 anos) — amante de la tecnologia y de crear soluciones practicas que faciliten el trabajo real.
+**Emilmar Cuarez** — amante de la tecnologia y de crear soluciones practicas que faciliten el trabajo real.

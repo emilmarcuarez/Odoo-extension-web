@@ -24,8 +24,7 @@ export const STORY_CHAPTERS = [
     sectionTag: "Nosotros",
     label: "Nosotros",
     title: "Emilmar Cuarez",
-    subtitle: "Tengo 24 años, soy amante de la tecnología y me mueve crear herramientas útiles que vuelvan más ligero el trabajo real.",
-    creatorAge: "24 años",
+    subtitle: "Soy amante de la tecnología y me mueve crear herramientas útiles que vuelvan más ligero el trabajo real.",
     creatorRole: "Creadora de Odoocito",
     storyParagraphs: [
       "Esta extensión nació entre pantallas de desarrollo Odoo, cansada de abrir diez archivos distintos solo para saber qué vista heredaba un campo o dónde vivía un compute.",

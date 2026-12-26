@@ -44,7 +44,7 @@ defineProps({
       >
         <div>
           <strong>Emilmar Cuarez en LinkedIn</strong>
-          <span>24 años · Tecnología y soluciones prácticas</span>
+          <span>Tecnología y soluciones prácticas</span>
         </div>
         <span class="row-arrow">↗</span>
       </a>
