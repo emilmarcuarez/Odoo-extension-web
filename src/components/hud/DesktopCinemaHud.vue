@@ -167,4 +167,10 @@ const emit = defineEmits(["selectChapter"]);
   height: 2px;
   background: #eab308;
 }
+
+@media (max-height: 780px) {
+  .cinema-hud-top {
+    padding: 18px clamp(24px, 4vw, 68px);
+  }
+}
 </style>

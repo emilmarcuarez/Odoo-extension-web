@@ -89,11 +89,11 @@ const formattedPageCount = computed(() => {
 <style scoped>
 .folio-dock {
   position: fixed;
-  left: clamp(28px, 4.8vw, 78px);
-  top: 52%;
+  left: clamp(24px, 4vw, 68px);
+  top: 53%;
   transform: translateY(-50%);
-  width: min(540px, 46vw);
-  max-height: calc(100vh - 120px);
+  width: min(500px, 40vw);
+  max-height: calc(100vh - 112px);
   z-index: 6;
   perspective: 1800px;
 }
@@ -111,7 +111,7 @@ const formattedPageCount = computed(() => {
   position: relative;
   display: flex;
   flex-direction: column;
-  max-height: calc(100vh - 120px);
+  max-height: calc(100vh - 112px);
   border-radius: 4px 18px 18px 4px;
   background: linear-gradient(150deg, #faf6ee 0%, #f4ede0 68%, #ede3d1 100%);
   color: #191421;
@@ -261,6 +261,20 @@ const formattedPageCount = computed(() => {
 @media (max-width: 1120px) {
   .folio-dock {
     width: min(500px, 54vw);
+  }
+}
+
+@media (max-height: 780px) {
+  .folio-body-viewport {
+    padding: 24px 28px 18px 34px;
+  }
+
+  .folio-page {
+    gap: 14px;
+  }
+
+  .folio-title-hero {
+    font-size: clamp(2.1rem, 3.1vw, 2.85rem);
   }
 }
 </style>

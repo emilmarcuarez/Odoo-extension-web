@@ -31,7 +31,7 @@ defineProps({
 <style scoped>
 .owl-bubble-container {
   position: absolute;
-  bottom: calc(100% - 22px);
+  bottom: calc(100% - 10px);
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -40,7 +40,7 @@ defineProps({
 }
 
 .bubble-offset-left {
-  left: 34%;
+  left: 44%;
   transform: translateX(-50%);
 }
 
@@ -104,5 +104,14 @@ defineProps({
 .thought-pop-leave-to {
   opacity: 0;
   transform: translate(-50%, 8px) scale(0.92);
+}
+
+@media (max-height: 780px) {
+  .bubble-cloud {
+    max-width: 184px;
+    padding: 6px 11px;
+    font-size: 0.71rem;
+    line-height: 1.3;
+  }
 }
 </style>

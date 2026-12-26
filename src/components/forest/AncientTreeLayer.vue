@@ -1,4 +1,7 @@
 <script setup>
+const TRUNK_SILHOUETTE_PATH =
+  "M844 950 C888 786 904 618 892 458 C882 346 854 248 806 164 C784 124 764 78 746 22 L848 16 C892 114 948 278 1006 288 C1074 288 1146 196 1226 62 L1328 84 C1260 206 1204 344 1196 488 C1192 634 1236 786 1314 950 Z";
+
 defineProps({
   layerMode: { type: String, required: true },
   treeParallaxStyle: { type: Object, required: true },
@@ -49,7 +52,7 @@ defineProps({
     </g>
 
     <path
-      d="M844 950 C888 786 904 618 892 458 C882 346 854 248 806 164 C784 124 764 78 746 22 L848 16 C892 114 948 278 1006 288 C1074 288 1146 196 1226 62 L1328 84 C1260 206 1204 344 1196 488 C1192 634 1236 786 1314 950 Z"
+      :d="TRUNK_SILHOUETTE_PATH"
       fill="url(#trunkSharedGrad)"
     />
 
@@ -110,11 +113,15 @@ defineProps({
         <stop offset="78%" stop-color="#1f172a" />
         <stop offset="100%" stop-color="#0f0d19" />
       </linearGradient>
+      <clipPath id="trunkLowerLipClip">
+        <path d="M800 588 L964 588 C974 592 982 596 988 598 C1028 608 1074 608 1114 598 C1120 596 1128 592 1138 588 L1360 588 L1360 960 L800 960 Z" />
+      </clipPath>
     </defs>
 
     <path
-      d="M895 588 C942 588 970 594 988 598 C1028 608 1074 608 1114 598 C1132 594 1160 588 1205 588 C1222 696 1258 824 1314 950 L844 950 C878 820 892 694 895 588 Z"
+      :d="TRUNK_SILHOUETTE_PATH"
       fill="url(#trunkFrontBlend)"
+      clip-path="url(#trunkLowerLipClip)"
     />
     <path
       d="M982 598 C1026 610 1076 610 1120 598"

@@ -163,49 +163,49 @@ export const STORY_CHAPTERS = [
 
 export const OWL_FLIGHT_KEYFRAMES = [
   {
-    leftPercent: 74,
-    topPercent: 28,
-    scale: 1.06,
-    rotationDeg: -3,
+    leftPercent: 73.5,
+    topPercent: 35,
+    scale: 1.0,
+    rotationDeg: -2,
     glowIntensity: 0.45,
     opacity: 1
   },
   {
-    leftPercent: 78.5,
-    topPercent: 35,
-    scale: 0.96,
-    rotationDeg: 5,
+    leftPercent: 77,
+    topPercent: 40,
+    scale: 0.94,
+    rotationDeg: 4,
     glowIntensity: 0.6,
     opacity: 1
   },
   {
     leftPercent: 69.5,
-    topPercent: 42,
-    scale: 0.9,
-    rotationDeg: -6,
+    topPercent: 45,
+    scale: 0.88,
+    rotationDeg: -5,
     glowIntensity: 0.72,
     opacity: 1
   },
   {
-    leftPercent: 75.5,
-    topPercent: 49,
+    leftPercent: 75,
+    topPercent: 50,
     scale: 0.82,
-    rotationDeg: 4,
+    rotationDeg: 3,
     glowIntensity: 0.85,
     opacity: 1
   },
   {
     leftPercent: 73,
     topPercent: 54.5,
-    scale: 0.72,
+    scale: 0.74,
     rotationDeg: -2,
     glowIntensity: 1,
     opacity: 1
   },
   {
     leftPercent: 73,
-    topPercent: 59,
-    scale: 0.64,
+    topPercent: 58.5,
+    scale: 0.66,
     rotationDeg: 0,
     glowIntensity: 1.15,
     opacity: 1

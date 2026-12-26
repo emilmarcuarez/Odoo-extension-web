@@ -165,8 +165,8 @@ const pupilTransform = computed(() => {
 
 .owl-mode-flight .owl-transform-rig {
   position: absolute;
-  width: 260px;
-  height: 260px;
+  width: clamp(168px, 25vh, 240px);
+  height: clamp(168px, 25vh, 240px);
   will-change: transform, left, top;
 }
 

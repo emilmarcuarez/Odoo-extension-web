@@ -126,10 +126,10 @@ const runeGlowOpacity = computed(() => {
 
 .enchanted-moon {
   position: absolute;
-  top: 6vh;
-  left: 37vw;
-  width: 96px;
-  height: 96px;
+  top: clamp(26px, 4.8vh, 52px);
+  left: 45.5vw;
+  width: clamp(68px, 5.6vw, 86px);
+  height: clamp(68px, 5.6vw, 86px);
 }
 
 .moon-halo {

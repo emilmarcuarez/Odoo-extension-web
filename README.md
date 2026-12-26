@@ -6,7 +6,7 @@ Sitio web interactivo de **Odoocito**, la extension de inspeccion y desarrollo p
 
 ## Enlaces Oficiales
 
-- **Sitio web en vivo (Cloudflare Workers):** https://odoocito.emilmarcuarez.workers.dev
+- **Sitio web:** https://odoocito.emilmarcuarez.workers.dev
 - **Descargar extension (Mozilla Firefox):** https://addons.mozilla.org/en-US/firefox/addon/odoo-super-inspector/
 - **Repositorio de la extension:** https://github.com/emilmarcuarez/odoocito
 - **Reportar problemas o proponer mejoras (Issues):** https://github.com/emilmarcuarez/odoocito/issues
@@ -67,16 +67,14 @@ npm run build
 npm run preview
 ```
 
-## Despliegue en Cloudflare Workers (Plan Gratuito)
+## Despliegue
 
-El proyecto esta configurado con `cf` (`cloudflare.config.ts`) y `@cloudflare/vite-plugin` para desplegarse como sitio estatico SPA (100% gratuito con **Workers Static Assets**) usando `base: "/"` en `vite.config.js`:
+El proyecto esta configurado con `cf` (`cloudflare.config.ts`) y `@cloudflare/vite-plugin` para desplegarse como sitio estatico SPA usando `base: "/"` en `vite.config.js`:
 
 ```bash
 npm run build
 npm run deploy
 ```
-
-URL en produccion: https://odoocito.emilmarcuarez.workers.dev
 
 ## Autora
 

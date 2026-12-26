@@ -181,4 +181,31 @@ defineProps({
     transform: translateX(240%);
   }
 }
+
+@media (max-height: 780px) {
+  .owl-laptop-stage {
+    top: 74%;
+    width: 194px;
+    gap: 6px;
+  }
+
+  .laptop-screen-back {
+    width: 82px;
+    height: 46px;
+  }
+
+  .laptop-keyboard-base {
+    width: 102px;
+    height: 6px;
+  }
+
+  .mini-inspector-popup {
+    padding: 6px 8px;
+  }
+
+  .inspector-title,
+  .inspector-code-lines {
+    font-size: 0.56rem;
+  }
+}
 </style>
