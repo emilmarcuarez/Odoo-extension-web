@@ -41,14 +41,15 @@ defineProps({
     <circle cx="1051" cy="522" r="215" fill="url(#hollowAmbientHalo)" />
 
     <g>
-      <path d="M840 245 Q955 110 1125 90 Q1295 108 1410 240 Q1440 160 1440 0 L790 0 Q800 155 840 245 Z" fill="#101826" opacity="0.94" />
-      <ellipse cx="970" cy="182" rx="165" ry="105" fill="#13232c" opacity="0.82" />
-      <ellipse cx="1220" cy="166" rx="185" ry="118" fill="#17192b" opacity="0.92" />
-      <ellipse cx="1090" cy="96" rx="205" ry="96" fill="#141a2b" opacity="0.95" />
+      <path d="M724 238 Q812 96 980 68 Q1142 38 1318 78 Q1435 104 1520 206 L1520 -90 L700 -90 Q692 126 724 238 Z" fill="#0d1522" opacity="0.96" />
+      <ellipse cx="820" cy="182" rx="146" ry="88" fill="#101c28" opacity="0.92" />
+      <ellipse cx="1010" cy="146" rx="190" ry="114" fill="#121e2b" opacity="0.94" />
+      <ellipse cx="1260" cy="156" rx="205" ry="120" fill="#131829" opacity="0.95" />
+      <ellipse cx="1410" cy="198" rx="148" ry="96" fill="#0f1524" opacity="0.94" />
     </g>
 
     <path
-      d="M852 900 C892 752 904 606 892 458 C882 346 842 246 782 178 L882 156 C936 232 974 294 1006 294 C1074 294 1142 212 1216 128 L1302 168 C1242 260 1202 366 1196 488 C1192 628 1232 764 1302 900 Z"
+      d="M844 950 C888 786 904 618 892 458 C882 346 854 248 806 164 C784 124 764 78 746 22 L848 16 C892 114 948 278 1006 288 C1074 288 1146 196 1226 62 L1328 84 C1260 206 1204 344 1196 488 C1192 634 1236 786 1314 950 Z"
       fill="url(#trunkSharedGrad)"
     />
 
@@ -59,8 +60,23 @@ defineProps({
       <path d="M1154 330 C1148 420 1152 560 1160 740" />
     </g>
 
-    <path d="M908 394 C852 364 808 334 742 308" stroke="#1b1526" stroke-width="24" stroke-linecap="round" fill="none" />
-    <path d="M1192 380 C1252 348 1316 324 1402 302" stroke="#171222" stroke-width="22" stroke-linecap="round" fill="none" />
+    <path d="M908 394 C848 362 794 334 732 314" stroke="#1b1526" stroke-width="24" stroke-linecap="round" fill="none" />
+    <path d="M1192 380 C1256 346 1326 322 1418 300" stroke="#171222" stroke-width="22" stroke-linecap="round" fill="none" />
+
+    <g>
+      <ellipse cx="730" cy="300" rx="54" ry="30" fill="#13232c" opacity="0.88" />
+      <ellipse cx="766" cy="284" rx="44" ry="26" fill="#111d2a" opacity="0.86" />
+      <ellipse cx="1408" cy="286" rx="64" ry="34" fill="#15192b" opacity="0.9" />
+    </g>
+
+    <g>
+      <path d="M712 198 C736 124 804 82 882 96 C928 42 1018 22 1094 52 C1168 18 1272 28 1336 78 C1408 72 1476 112 1510 176 L1510 -85 L700 -85 Z" fill="#111c2b" opacity="0.96" />
+      <ellipse cx="834" cy="170" rx="134" ry="74" fill="#13232e" opacity="0.9" />
+      <ellipse cx="998" cy="150" rx="168" ry="90" fill="#152130" opacity="0.92" />
+      <ellipse cx="1214" cy="154" rx="176" ry="94" fill="#181b2e" opacity="0.94" />
+      <ellipse cx="1376" cy="176" rx="140" ry="78" fill="#14182a" opacity="0.92" />
+      <path d="M718 192 C734 142 778 106 832 98" stroke="#dbeafe" stroke-width="2" stroke-linecap="round" fill="none" opacity="0.16" />
+    </g>
 
     <g class="bark-runes" :style="{ opacity: runeGlowOpacity }">
       <path d="M928 446 L918 455 L928 464" stroke="#4fd1c5" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" fill="none" />
@@ -97,7 +113,7 @@ defineProps({
     </defs>
 
     <path
-      d="M895 588 C942 588 970 594 988 598 C1028 608 1074 608 1114 598 C1132 594 1160 588 1205 588 C1222 696 1256 802 1302 900 L852 900 C880 798 892 694 895 588 Z"
+      d="M895 588 C942 588 970 594 988 598 C1028 608 1074 608 1114 598 C1132 594 1160 588 1205 588 C1222 696 1258 824 1314 950 L844 950 C878 820 892 694 895 588 Z"
       fill="url(#trunkFrontBlend)"
     />
     <path

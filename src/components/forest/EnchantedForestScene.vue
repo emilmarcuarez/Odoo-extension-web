@@ -53,17 +53,17 @@ const runeGlowOpacity = computed(() => {
       :midground-parallax-style="midgroundParallaxStyle"
     />
 
+    <div class="enchanted-moon" :style="distantParallaxStyle">
+      <div class="moon-halo"></div>
+      <div class="moon-core"></div>
+    </div>
+
     <AncientTreeLayer
       layer-mode="background"
       :tree-parallax-style="treeParallaxStyle"
       :portal-glow-opacity="portalGlowOpacity"
       :rune-glow-opacity="runeGlowOpacity"
     />
-
-    <div class="enchanted-moon" :style="distantParallaxStyle">
-      <div class="moon-halo"></div>
-      <div class="moon-core"></div>
-    </div>
   </div>
 
   <div v-else class="forest-layer forest-layer-foreground" aria-hidden="true">
@@ -126,8 +126,8 @@ const runeGlowOpacity = computed(() => {
 
 .enchanted-moon {
   position: absolute;
-  top: 10vh;
-  left: 52vw;
+  top: 6vh;
+  left: 37vw;
   width: 96px;
   height: 96px;
 }

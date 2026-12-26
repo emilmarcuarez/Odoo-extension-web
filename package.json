@@ -6,13 +6,17 @@
   "scripts": {
     "dev": "vite",
     "build": "vite build",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "deploy": "cf deploy"
   },
   "dependencies": {
     "vue": "^3.5.13"
   },
   "devDependencies": {
-    "@vitejs/plugin-vue": "^5.2.1",
-    "vite": "^6.2.0"
+    "@cloudflare/vite-plugin": "^2.0.0",
+    "@vitejs/plugin-vue": "^6.1.2",
+    "cf": "^1.4.0",
+    "typescript": "^7.1.2",
+    "vite": "^7.3.8"
   }
 }
