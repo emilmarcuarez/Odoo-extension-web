@@ -1,0 +1,51 @@
+:root {
+  --forest-obsidian: #070a10;
+  --forest-twilight: #111524;
+  --odoo-plum: #714b67;
+  --odoo-plum-deep: #56374e;
+  --forest-teal: #4fd1c5;
+  --forest-teal-ink: #115e59;
+  --lantern-gold: #eab308;
+  --vellum-paper: #f6f1e7;
+  --vellum-shade: #ebe2d2;
+  --ink-primary: #191421;
+  --ink-muted: #5b5368;
+  --hairline-ink: rgba(25, 20, 33, 0.14);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  background: var(--forest-obsidian);
+}
+
+body {
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  background: var(--forest-obsidian);
+  color: var(--vellum-paper);
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+button,
+a {
+  font-family: inherit;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
